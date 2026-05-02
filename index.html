@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe de Propensión - Power BI</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f9;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .report-container {
+            position: relative;
+            width: 90%;
+            max-width: 1200px;
+            background: #fff;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Contenedor responsivo para mantener la proporción de Power BI */
+        .responsive-iframe {
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+            padding-top: 56.25%; /* Relación de aspecto 16:9 */
+        }
+
+        .responsive-iframe iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        h2 {
+            color: #1a5276;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #555;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Análisis de Propensión y Siniestralidad</h2>
+    <p>Visualización interactiva del modelo logístico para el relanzamiento de agosto 2023.</p>
+
+    <div class="report-container">
+        <div class="responsive-iframe">
+            <<iframe title="coladera" width="1024" height="1060" src="https://app.powerbi.com/view?r=eyJrIjoiYjE1ZGVmNjUtZmU4NS00NTIyLTkxY2YtNGIyMDY0YTcyOTAzIiwidCI6IjcxYzU2ZTAzLWNiYzAtNDVkNC04NmM5LTJiZGRiYzZjZDZmYyIsImMiOjR9" frameborder="0" allowFullScreen="true"></iframe>
+        </div>
+    </div>
+
+</body>
+</html>
